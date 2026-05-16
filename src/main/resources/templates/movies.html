@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" xmls="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hello movies</title>
+
+    <th:block th:replace="~{fragments :: google-font}"></th:block>
+    <th:block th:replace="~{ fragments :: style-css}"> </th:block>
+  </head>
+  <body>
+    <header th:replace="~{fragments :: head-site}"></header>
+    <main>
+      <section class="movie-sec">
+        <div class="main-movie-div">
+          <div th:each="movie: ${movies}" class="div-card">
+            <a th:href="@{/movies/{id}(id=${movie.id})}">
+              <figure>
+                <div class="movie-img">
+                  <img th:src="${movie.image}" th:alt="${movie.title}" />
+                </div>
+                <figcaption th:text="${movie.title}"></figcaption>
+              </figure>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

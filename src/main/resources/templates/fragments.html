@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" xmls="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hello Home</title>
+
+    <th:block th:fragment="google-font">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap" rel="stylesheet">
+    </th:block>
+
+    <th:block th:fragment="style-css">
+      <link rel="stylesheet" th:href="@{/css/style.css}" />
+    </th:block>
+  </head>
+  <body>
+
+
+    <th:block th:fragment="head-site">
+      <header>
+        <section class="sec-head">
+          <div class="div-head">
+            <div class="best-of">
+              <a th:href="@{/}">
+                <h1 th:text="'Best of Miyazaki by '+${name}" />
+              </a>
+            </div>
+            <div class="div-link">
+              <div class="head-link">
+                <a th:href="@{/movies}">Movies</a>
+              </div>
+              <div class="head-link">
+                <a th:href="@{/songs}">Songs</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </header>
+    </th:block>
+    <main></main>
+  </body>
+</html>

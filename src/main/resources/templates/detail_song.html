@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hello detail song</title>
+
+    <th:block th:replace="~{fragments  :: google-font}"></th:block>
+    <th:block th:replace="~{fragments  :: style-css}"></th:block>
+  </head>
+  <body>
+    <header th:replace="~{ fragments :: head-site}"></header>
+    <main>
+      <section class="movie-sec">
+        <div class="song-det">
+          <span th:text="|${song.title} -- ${song.author}|" />
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
